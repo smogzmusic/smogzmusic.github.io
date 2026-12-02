@@ -1,0 +1,281 @@
+@import url('https://fonts.googleapis.com/css2?family=Quantico:wght@400;700&display=swap');
+
+html, body {
+  margin: 0;
+  height: 100%;
+}
+
+body {
+  font-family: "Quantico", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+
+  background-image: linear-gradient(to bottom, rgba(255, 192, 150, 0.116), rgba(0, 0, 0, 0.568)), url('resources/background.png');
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+}
+
+.avatar {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%; 
+  object-fit: cover;   
+  display: block;
+  margin: 0 auto;
+  margin-top: 10px;
+  border: 5px solid rgba(255, 102, 0, 0.26);
+}
+
+.gallery { 
+  width: 90%;
+  height: 125%;
+  max-width: 2000px;
+  max-height: 2000px;
+  margin: 50px auto; 
+  background-color: rgba(31, 15, 2, 0.5);
+  border: 2px solid rgba(255, 102, 0, 0.507);
+  padding: 30px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  animation: fadeIn2 0.5s ease-out forwards;
+}
+
+.img {
+  width: 100%;
+  object-fit: cover; 
+  border: 3px solid rgba(255, 102, 0, 0.5);
+  box-sizing: border-box;
+  display: block;
+}
+
+.greeting {
+    background-color: rgba(31, 15, 2, 0.5);
+    border: 2px solid rgba(255, 102, 0, 0.507);
+    padding: 10px 45px;
+    color: rgb(255, 115, 0);
+    letter-spacing: 10px;
+
+    display: block;
+    width: max-content;
+    margin: 0 auto;
+}
+
+
+
+.intro {
+    background-color: rgba(31, 15, 2, 0.5);
+    border: 2px solid rgba(255, 102, 0, 0.507);
+    display: block;
+    padding: 10px 45px;
+    color: rgb(255, 115, 0);
+    letter-spacing: 10px;
+    width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+    margin-top: 20px;
+    animation: fadeIn2 0.5s ease-out forwards;
+}
+
+.passage {
+    background-color: rgba(31, 15, 2, 0.5);
+    border: 2px solid rgba(255, 102, 0, 0.507);
+    display: block;
+    padding: 10px 45px;
+    color: rgb(255, 115, 0);
+    letter-spacing: 5px;
+    width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+    margin-top: 20px;
+    animation: fadeIn2 1s ease-out forwards;
+}
+
+.choices {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+  margin-top: 50px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn2 {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.button_main {
+    width: 200px;
+    height: 50px;
+    margin: 20px;
+    background-color: rgba(31, 15, 2, 0.712);
+    border: 2px solid rgba(255, 102, 0, 0.507);
+    display: inline-block;
+    padding: 10px 45px;
+    color: rgb(255, 115, 0);
+    letter-spacing: 10px;
+    text-align: center;
+    font-size: 40px;
+    text-decoration: none;
+    transition: ease-in-out 0.5s;
+
+    opacity: 0;
+    animation: fadeIn 2s ease-out forwards;
+}
+
+.button_main:nth-child(1) {
+    animation-delay: 1.2s;
+}
+.button_main:nth-child(2) {
+    animation-delay: 1.4s;
+}
+.button_main:nth-child(3) {
+    animation-delay: 1.6s;
+}
+
+.button_main:hover {
+    width: 220px;
+    height: 75px;
+    font-size: 50px;
+}
+
+.category {
+    background-color: rgba(31, 15, 2, 0.5);
+    border: 2px solid rgba(255, 102, 0, 0.507);
+    display: block;
+    padding: 0px;
+    color: rgb(255, 115, 0);
+    letter-spacing: 10px;
+    width: 750px;
+    height: 75px;
+    margin: 0 auto;
+    font-size: 20px;
+    text-align: center;
+    margin-top: 20px;
+    animation: fadeIn 1s ease-out forwards;
+}
+
+.message{
+    opacity: 0;
+    background-color: rgba(31, 15, 2, 0.5);
+    border: 2px solid rgba(255, 102, 0, 0.507);
+    display: block;
+    padding: 0px;
+    color: rgb(255, 115, 0);
+    letter-spacing: 5px;
+    margin: 0 auto;
+    width: 750px;
+    font-size: 15px;
+    text-align: center;
+    margin-top: 20px;
+    animation: fadeIn 1s ease-out forwards;
+    animation-delay: 1.2s;
+}
+
+.player {
+    background-color: rgba(31, 15, 2, 0.5);
+    border: 2px solid rgba(255, 102, 0, 0.507);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    padding: 10px 45px;
+    color: rgb(255, 115, 0);
+    letter-spacing: 10px;
+    width: 90%;
+    max-width: 1000px;
+    margin: 20px auto 0 auto;
+    text-align: center;
+    box-sizing: border-box;
+    animation: fadeIn 1.5s ease-out forwards;
+}
+
+audio {
+  border:2px solid rgba(255, 102, 0, 0.514);
+  border-radius: 50px;
+}
+
+audio::-webkit-media-controls-panel {
+  background-color: #2b0e02;
+}
+
+audio::-webkit-media-controls-mute-button,
+audio::-webkit-media-controls-play-button,
+audio::-webkit-media-controls-timeline-container,
+audio::-webkit-media-controls-current-time-display,
+audio::-webkit-media-controls-time-remaining-display,
+audio::-webkit-media-controls-timeline,
+audio::-webkit-media-controls-volume-slider-container,
+audio::-webkit-media-controls-volume-slider,
+audio::-webkit-media-controls-seek-back-button,
+audio::-webkit-media-controls-seek-forward-button,
+audio::-webkit-media-controls-fullscreen-button,
+audio::-webkit-media-controls-rewind-button,
+audio::-webkit-media-controls-return-to-realtime-button,
+audio::-webkit-media-controls-toggle-closed-captions-button
+{
+  filter: invert();
+}
+
+.back {
+    opacity: 0;
+    background-color: rgba(31, 15, 2, 0.5);
+    border: 2px solid rgba(255, 102, 0, 0.507);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    padding: 10px 45px;
+    color: rgb(255, 115, 0);
+    letter-spacing: 10px;
+    width: 90%;
+    width: 200px;
+    margin: 20px auto 0 auto;
+    text-align: center;
+    box-sizing: border-box;
+    animation: fadeIn 1.5s ease-out forwards;
+    animation-delay: 2s;
+}
+
+.back:visited {
+    opacity: 0;
+    background-color: rgba(31, 15, 2, 0.5);
+    border: 2px solid rgba(255, 102, 0, 0.507);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    padding: 10px 45px;
+    color: rgb(255, 115, 0);
+    letter-spacing: 10px;
+    width: 90%;
+    width: 200px;
+    margin: 20px auto 0 auto;
+    text-align: center;
+    box-sizing: border-box;
+    animation: fadeIn 1.5s ease-out forwards;
+    animation-delay: 2s;
+}
+
+
